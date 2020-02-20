@@ -4,7 +4,7 @@
 
 ## Configuration du service (fichiers, options,...)
 
-## Maintient des services ( mise à jour du serveur, ajout/retrait d'utilisateur, modif du contenu,...)
+## Maintient du service ( mise à jour du serveur, ajout/retrait d'utilisateur, modif du contenu,...)
 
 ## Test du bon fonctionnement ( procédure de validation, infrastructure e monitoring)
 

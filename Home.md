@@ -15,14 +15,14 @@ Pour ce faire, il nous est demandé d'utiliser des conteneurs Docker afin de met
 Nous devons également couper notre infrastructure en 2 zone, une zone interne et une zone DMZ pour plus de sécuritée
 ***
 ## Sections :
-### *  Installation des services
+### 1.  Installation des services
 [Page Installation](https://github.com/Frodon001/2tl2AdminGr10/wiki/Installation-des-Services)
 
-### Configuration du service (fichiers, options,...)
+### 2. Configuration du service (fichiers, options,...)
 [Page Configuration des Services](https://github.com/Frodon001/2tl2AdminGr10/wiki/Configuration-du-service)
-### * Maintient du service ( mise à jour du serveur, ajout/retrait d'utilisateur, modif du contenu,...)
+### 3. Maintient du service ( mise à jour du serveur, ajout/retrait d'utilisateur, modif du contenu,...)
 
-### * Architecture
+### 4. Architecture
 [Page Architecture](https://github.com/Frodon001/2tl2AdminGr10/wiki/Architecture)
 
 ***

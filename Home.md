@@ -1,6 +1,7 @@
 # Sections :
 
 ## Installation des services
+[Page Installation](https://github.com/Frodon001/2tl2AdminGr10/wiki/Installation-des-Services)
 
 ## Configuration du service (fichiers, options,...)
 

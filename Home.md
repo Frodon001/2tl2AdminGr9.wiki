@@ -1,6 +1,12 @@
 # Sections :
 
-## Installation du service
+## Installation des services
+
+### Serveur Web
+
+### Serveur de Base de donnée
+
+### Serveur DNS
 
 ## Configuration du service (fichiers, options,...)
 

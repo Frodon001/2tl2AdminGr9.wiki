@@ -8,8 +8,8 @@
 - lancement du docker
 
 `docker run  -p 80:80 -d --name web glemer/wt_web_vitrine`
-- accès au docker depuis votre port 
-( ou au notre à l'adresse 51.178.41.108 )
+- accès au docker depuis votre adresse:8080
+( ou au notre à l'adresse 51.178.41.108:8080 )
 ### Interne
 ## Serveur de Base de donnée
 

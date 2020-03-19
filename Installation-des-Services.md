@@ -21,9 +21,13 @@
 - récupération des fichiers nécessaires
 
 `mkdir DNS`
+
 `cd DNS`
+
 `curl -o download.sh https://raw.githubusercontent.com/Frodon001/2tl2AdminGr10/master/serv_dns/DNS/download.sh`
+
 `chmod +x download.sh`
+
 `./download.sh``
 
 - lancement du docker compose

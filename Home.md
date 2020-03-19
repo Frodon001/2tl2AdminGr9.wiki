@@ -25,6 +25,8 @@ Nous devons également couper notre infrastructure en 2 zone, une zone interne e
 ### 4. Architecture
 [Page Architecture](https://github.com/Frodon001/2tl2AdminGr10/wiki/Architecture)
 
+### 5. Analyse sécurité 
+[Page Sécurité](https://github.com/Frodon001/2tl2AdminGr10/wiki/Analyse-Sécurité)
 ***
 ### Test du bon fonctionnement ( procédure de validation, infrastructure e monitoring)
 

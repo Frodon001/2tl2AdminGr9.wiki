@@ -24,7 +24,7 @@
 
 `cd DNS`
 
-`curl -o download.sh https://raw.githubusercontent.com/Frodon001/2tl2AdminGr10/master/serv_dns/DNS/download.sh`
+`curl -o download.sh https://raw.githubusercontent.com/Frodon001/2tl2AdminGr9/master/serv_dns/DNS/download.sh`
 
 `chmod +x download.sh`
 

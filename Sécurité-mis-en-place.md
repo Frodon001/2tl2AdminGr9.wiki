@@ -1,4 +1,4 @@
-# 1)SSH & VPS
+# 1) SSH & VPS
 
 ## 1.1)Création de l’utilisateur sur le serveur OVH 
 * adduser « name » florent
@@ -19,6 +19,6 @@ la clé publique fournit par la prof dans moodle
 * Pour les deux dossiers ‘.ssh’ (prof et vous) changer les permissions en tapant ‘chmod 0600 ~/.ssh/*’ sur chaque compte
 * Redemarrez service SSH tapez ‘sudo service sshd restart’
 
-# Fail2Ban
+# 2) Fail2Ban
 Nous utilisons Fail2ban qui est un framework de prévention contre les intrusions, écrit en Python. Il fonctionne sur les systèmes POSIX possédant une interface de contrôle des paquets ou un pare-feu. 
 La configuration suivra

@@ -27,6 +27,14 @@ Nous devons également couper notre infrastructure en 2 zone, une zone interne e
 
 ### 5. Analyse sécurité 
 [Page Sécurité](https://github.com/Frodon001/2tl2AdminGr10/wiki/Analyse-Sécurité)
+
+### 6. Sécurité mise en place
+[Page Sécurité mis en place](https://github.com/Frodon001/2tl2AdminGr9/wiki/S%C3%A9curit%C3%A9-mis-en-place)
+
+### 7. Service mail
+[Page Service mail](https://github.com/Frodon001/2tl2AdminGr9/wiki/Service-mail)
+
+
 ***
 ### Test du bon fonctionnement ( procédure de validation, infrastructure e monitoring)
 

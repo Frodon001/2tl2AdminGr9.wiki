@@ -40,3 +40,4 @@ Nous devons également couper notre infrastructure en 2 zone, une zone interne e
 
 ***
 ### Troubleshooting du service ( fichiers logs, outils de debuggings,...)
+[Page Troubleshooting](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting)

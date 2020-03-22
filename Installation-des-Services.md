@@ -28,7 +28,7 @@
 
 `chmod +x download.sh`
 
-`./download.sh``
+`./download.sh`
 
 - lancement du docker compose
 

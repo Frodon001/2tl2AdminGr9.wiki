@@ -34,7 +34,6 @@ Du côté du serveur DNS :
 * utilisation d'un proxy en interne 
 * mise en place de DNSSEC
 
-Pour le serveur Mail :
 
 
 

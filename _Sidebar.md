@@ -3,6 +3,6 @@
 3. [Architecture](https://github.com/Frodon001/2tl2AdminGr9/wiki/Architecture)
 4. [Installation des Services](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-des-Services)
 5. [Configuration des service](https://github.com/Frodon001/2tl2AdminGr9/wiki/Configuration-des-service)
- * [Service-mail](https://github.com/Frodon001/2tl2AdminGr9/wiki/Service-mail)
+     * [Service-mail](https://github.com/Frodon001/2tl2AdminGr9/wiki/Service-mail)
 6. [Sécurité-mis-en-place](https://github.com/Frodon001/2tl2AdminGr9/wiki/Sécurité-mis-en-place)
 7. [troubleshooting](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting)

@@ -18,7 +18,7 @@ Le Serveur Mail
 1. Spam
 2. Phishing
 3. Rupture d'intégrité
-4. Faille de condifentalité
+4. Faille de confidentialité
 
 ### Contre mesures
 Nous avons commencé par sécuriser nos VPS :

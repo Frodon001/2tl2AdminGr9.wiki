@@ -1,4 +1,4 @@
-# VPS
+## VPS
 1. SSH & VPS
 
    *.Création de l’utilisateur sur le serveur OVH 
@@ -25,3 +25,8 @@
 2. Fail2Ban
 Nous utilisons Fail2ban qui est un framework de prévention contre les intrusions, écrit en Python. Il fonctionne sur les systèmes POSIX possédant une interface de contrôle des paquets ou un pare-feu. 
 La configuration suivra
+
+## DNS
+Sécurisation du DNS par la mise en place du protocole DNSSEC afin de limiter les problèmes de sécuritées en lien avec le serveur DNS.
+
+Deplus, nous utilisons une infrastucture comprenant un serveur DNS en DMZ pour le contact avec le réseau extérieur, ainsi que un serveur Proxy reléant l'information au réseau interne de l'entreprise. Cela permet d'issoler au mieux les 2 réseau et de mainternir la sécurité vis-a-vis des paquets au seins de notre entrepise, mais aussi de maintenir le réseau fonctionnelle en cas d'attaque DDOS sur le DNS extérieur qui est situé en DMZ.

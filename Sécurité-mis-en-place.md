@@ -23,7 +23,7 @@
       * Redemarrez service SSH tapez ‘sudo service sshd restart’
 
 2. Fail2Ban
-Nous utilisons Fail2ban qui est un framework de prévention contre les intrusions, écrit en Python. Il fonctionne sur les systèmes POSIX possédant une interface de contrôle des paquets ou un pare-feu. 
+Nous utilisons Fail2ban qui est un framework de prévention contre les intrusions, écrit en Python. Il fonctionne sur les systèmes POSTFIX possédant une interface de contrôle des paquets ou un pare-feu. 
 La configuration suivra
 
 ## DNS

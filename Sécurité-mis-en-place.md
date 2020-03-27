@@ -1,10 +1,10 @@
 1. SSH & VPS
 
    *.Création de l’utilisateur sur le serveur OVH 
-      * adduser « name » florent
-      * passwd « password » ******
+      * adduser « name »
+      * passwd « password »
 
-   * Création du compte prof
+   * Création du compte professeur
       * adduser vvandens
       * passwd *********
       * Editer fichier ‘/etc/sudoers’ en ajoutant la ligne :

@@ -10,7 +10,7 @@ Pour ce faire, il nous est demandé d'utiliser des conteneurs Docker afin de met
 * Résolveur DNS
 * SOA
 ### 2. Base de donnée
-* Base de donnée
+* Serveur de base de donnée Mysql
 ***
 Nous devons également couper notre infrastructure en 2 zone, une zone interne et une zone DMZ pour plus de sécuritée
 ***

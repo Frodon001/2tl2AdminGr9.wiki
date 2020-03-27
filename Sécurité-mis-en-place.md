@@ -1,10 +1,10 @@
-# 1) SSH & VPS
+1. SSH & VPS
 
-## 1.1)Création de l’utilisateur sur le serveur OVH 
+Création de l’utilisateur sur le serveur OVH 
 * adduser « name » florent
 * passwd « password » ******
 
-## 1.2)Création du compte prof
+Création du compte prof
 * adduser vvandens
 * passwd *********
 * Editer fichier ‘/etc/sudoers’ en ajoutant la ligne :
@@ -12,13 +12,13 @@
 * Se connecter au compte vvandens et ajouter dans ‘/home/vvandens/.ssh’
 la clé publique fournit par la prof dans moodle
 
-## 1.3)Génération de la clé chiffrer pour l’accès à notre compte
+Génération de la clé chiffrer pour l’accès à notre compte
 * Tapez la commande ‘ssh-keygen –t rsa –b ’
 * Tapez la commande ‘ssh-copy-id –i ~/.ssh/id_rsa.pub ‘
 * Editer le fichier ‘/etc/ssh/sshd_config’ modifier ‘PasswordAuthentification yes’ en ‘PasswordAuthentification no’ et ‘permitRootLogin yes’ en ‘permitRootLogin no’
 * Pour les deux dossiers ‘.ssh’ (prof et vous) changer les permissions en tapant ‘chmod 0600 ~/.ssh/*’ sur chaque compte
 * Redemarrez service SSH tapez ‘sudo service sshd restart’
 
-# 2) Fail2Ban
+2. Fail2Ban
 Nous utilisons Fail2ban qui est un framework de prévention contre les intrusions, écrit en Python. Il fonctionne sur les systèmes POSIX possédant une interface de contrôle des paquets ou un pare-feu. 
 La configuration suivra

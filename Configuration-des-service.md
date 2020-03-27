@@ -1,3 +1,3 @@
 # Configuration des service
 
-[Mail](https://github.com/Frodon001/2tl2AdminGr9/wiki/Service-mail)
+[Configuration du Mail](https://github.com/Frodon001/2tl2AdminGr9/wiki/Service-mail)

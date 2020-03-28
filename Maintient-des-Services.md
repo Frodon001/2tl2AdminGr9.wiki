@@ -5,7 +5,10 @@
 ## Service Mail
 
 ## Service Base de Donnée
-
+Pour modifier le contenu de la base de données :
+   * Stopper le service (a exécuter dans le dossier de celui-ci) : `docker-compose down -v`
+   * Modifier a souhait le fichier `db-init.sql` dans le dossier `sql-scripts`
+   * Relancer le service ( a exécuter dans le dossier de celui-ci) : `docker-compose up -d`
 ## Service Web
 * Vitrine
 Pour modifier le site vitrine, Modifier le code de ce dernier dans le docker.

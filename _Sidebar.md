@@ -4,5 +4,4 @@
 4. [Architecture](https://github.com/Frodon001/2tl2AdminGr9/wiki/Architecture)
 5. [Installation des Services](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-des-Services)
 6. [Maintient des Services](https://github.com/Frodon001/2tl2AdminGr9/wiki/Maintient-des-Services)
-7. [Configuration des service](https://github.com/Frodon001/2tl2AdminGr9/wiki/Configuration-des-service)
-8. [troubleshooting](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting)
+7. [troubleshooting](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting)

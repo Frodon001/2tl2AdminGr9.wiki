@@ -1,7 +1,10 @@
 # Maintient des Services
 
 ## Service DNS
-
+Pour modifier les paramètres du service DNS bind :
+   * Stopper le service (a exécuter dans le dossier de celui-ci) : `docker-compose down`
+   * Modifier a souhait les fichiers du dossier `bind`
+   * Relancer le service ( a exécuter dans le dossier de celui-ci) : `docker-compose up -d`
 ## Service Mail
 
 ## Service Base de Donnée

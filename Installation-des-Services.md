@@ -35,7 +35,7 @@
 `docker-compose up -d`
 
 - Vérification des données
-   * `docker exec -it database_db_1 bash -l` pour entrer en bash dans le docker
+   * `docker exec -it <NomDeLImage> bash -l` pour entrer en bash dans le docker
    * `mysql -u user -p`loggin dans mysql (password: user1234)
    * `use db;` séléctionner la db
    * `show tables;` montrer les tables

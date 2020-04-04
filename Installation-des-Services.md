@@ -34,6 +34,10 @@
 
 `docker-compose up -d`
 
+- Ajout des info de la base de donnée
+
+`docker exec -i db_db_1 mysql -uuser -puser1234 db < sql-scripts/db-init.sql`
+
 - Vérification des données
    * `docker exec -it <NomDeLImage> bash -l` pour entrer en bash dans le docker
    * `mysql -u user -p`loggin dans mysql (password: user1234)

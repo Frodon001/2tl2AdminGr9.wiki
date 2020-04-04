@@ -2,7 +2,7 @@
 
 ## Serveur Web
 
-### serveur web "2en1" - vitrine et b2b
+### serveur web "2en1" - vitrine et b2b et base de donnée
 - Mise en place de l'environement
 
 `mkdir web2in1`
@@ -19,24 +19,9 @@
 
 `docker-compose up -d`
 
-## Serveur de Base de donnée
-- Mise en place de l'environement
-
-`mkdir DB`
-
-`cd DB`
-
-- Récupération des fichiers
-
-`curl -o download.sh https://raw.githubusercontent.com/Frodon001/2tl2AdminGr9/master/database/download.sh`
-
-- Lancement de la base de donnée
-
-`docker-compose up -d`
-
 - Ajout des info de la base de donnée
 
-`docker exec -i db_db_1 mysql -uuser -puser1234 db < sql-scripts/db-init.sql`
+`docker exec -i web2in1_db_1 mysql -uuser -puser1234 db < sql-scripts/db-init.sql`
 
 - Vérification des données
    * `docker exec -it <NomDeLImage> bash -l` pour entrer en bash dans le docker

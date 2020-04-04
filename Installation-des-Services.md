@@ -1,16 +1,20 @@
 # Installation des services
 
 ## Serveur Web
-### Vitrine
-- récupération du docker
 
-`docker pull glemer/wt_web_vitrine`
-- lancement du docker
+### serveur web "2en1" - vitrine et b2b
+- Mise en place de l'environement
+`mkdir web2in1`
 
-`docker run  -p 80:80 -d --name web glemer/wt_web_vitrine`
-- accès au docker depuis votre adresse:8080
-( ou au notre à l'adresse 51.178.41.108:8080 )
-### Interne b2b
+`cd web2in1`
+
+-Récupérer les fichiers
+`curl -o download.sh https://raw.githubusercontent.com/Frodon001/2tl2AdminGr9/master/Web2in1/download.sh`
+
+`chmod 777 download.sh`
+
+- Lancement du docker
+`docker-compose up -d`
 
 ## Serveur de Base de donnée
 - Mise en place de l'environement
@@ -41,7 +45,7 @@
 
 `curl -o download.sh https://raw.githubusercontent.com/Frodon001/2tl2AdminGr9/master/serv_dns/DNS/download.sh`
 
-`chmod +x download.sh`
+`chmod 777 download.sh`
 
 `./download.sh`
 

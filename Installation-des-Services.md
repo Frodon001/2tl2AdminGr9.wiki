@@ -1,6 +1,6 @@
 # Installation des services
 
-## Instalation de la DMZ
+## Installation de la DMZ
 
 - Mise en place de l'environement
 
@@ -25,3 +25,5 @@
    * `mysql -u user -p`loggin dans mysql (password: user1234)
    * `use db;` séléctionner la db
    * `show tables;` montrer les tables
+
+## Installation du service MAIL

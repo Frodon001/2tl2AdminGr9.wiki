@@ -16,7 +16,7 @@
 
 `docker-compose up -d`
 
-- Ajout des info de la base de donnée
+- Ajout des informations de la base de donnée
 
 `docker exec -i dmz_db_1 mysql -uuser -puser1234 db < sql-scripts/db-init.sql`
 

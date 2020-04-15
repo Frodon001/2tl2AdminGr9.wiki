@@ -1,19 +1,16 @@
 # Installation des services
 
-## Serveur Web
+## Instalation de la DMZ
 
-### serveur web "2en1" - vitrine et b2b et base de donnée
 - Mise en place de l'environement
 
-`mkdir web2in1`
+`curl -o download.sh https://raw.githubusercontent.com/Frodon001/2tl2AdminGr9/master/DMZ/download.sh`
 
-`cd web2in1`
+`chmod 777 download.sh`
 
 -Récupérer les fichiers
 
-`curl -o download.sh https://raw.githubusercontent.com/Frodon001/2tl2AdminGr9/master/Web2in1/download.sh`
-
-`chmod 777 download.sh`
+`./download.sh`
 
 - Lancement du docker
 
@@ -21,30 +18,10 @@
 
 - Ajout des info de la base de donnée
 
-`docker exec -i web2in1_db_1 mysql -uuser -puser1234 db < sql-scripts/db-init.sql`
+`docker exec -i dmz_db_1 mysql -uuser -puser1234 db < sql-scripts/db-init.sql`
 
 - Vérification des données
    * `docker exec -it <NomDeLImage> bash -l` pour entrer en bash dans le docker
    * `mysql -u user -p`loggin dans mysql (password: user1234)
    * `use db;` séléctionner la db
    * `show tables;` montrer les tables
-
-## Serveur DNS
-- récupération du docker
-
-`docker pull glemer/wt_dns`
-- récupération des fichiers nécessaires
-
-`mkdir DNS`
-
-`cd DNS`
-
-`curl -o download.sh https://raw.githubusercontent.com/Frodon001/2tl2AdminGr9/master/serv_dns/DNS/download.sh`
-
-`chmod 777 download.sh`
-
-`./download.sh`
-
-- lancement du docker compose
-
-`docker-compose up -d`

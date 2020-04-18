@@ -30,6 +30,7 @@
 
 - Vérification des Services Web
 si tout est correctement mis en places les pages web respectives sont disponibles aux adresses suivantes :
-   *[vitrine](http://www.wt2-9.ephec-ti.be/)
-   *[b2b](http://b2b.wt2-9.ephec-ti.be/)
+
+   * [vitrine](http://www.wt2-9.ephec-ti.be/)
+   * [b2b](http://b2b.wt2-9.ephec-ti.be/)
 ## Installation du service MAIL

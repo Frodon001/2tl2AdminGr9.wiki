@@ -22,15 +22,4 @@
 
 `docker exec -i dmz_db_1 mysql -uuser -puser1234 db < sql-scripts/db-init.sql`
 
-- Vérification des données
-   * `docker exec -it <NomDeLImage> bash -l` pour entrer en bash dans le docker
-   * `mysql -u user -p`loggin dans mysql (password: user1234)
-   * `use db;` séléctionner la db
-   * `show tables;` montrer les tables
-
-- Vérification des Services Web
-si tout est correctement mis en places les pages web respectives sont disponibles aux adresses suivantes :
-
-   * [vitrine](http://www.wt2-9.ephec-ti.be/)
-   * [b2b](http://b2b.wt2-9.ephec-ti.be/)
 ## Installation du service MAIL

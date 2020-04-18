@@ -1,7 +1,7 @@
 ## VPS
 1. SSH & VPS
 
-   *.Création de l’utilisateur sur le serveur OVH 
+   * Création de l’utilisateur sur le serveur OVH 
       * adduser « name »
       * passwd « password »
 

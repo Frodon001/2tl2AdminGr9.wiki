@@ -1,14 +1,16 @@
 # Installation des services
 
-## Installation de la DMZ
+## Récupération du ficher de téléchargement
 
-- Mise en place de l'environement
+- téléchargement du fichier
 
 `curl -o download.sh https://raw.githubusercontent.com/Frodon001/2tl2AdminGr9/master/DMZ/download.sh`
 
+- rendre le fichier exécutable
+
 `chmod 777 download.sh`
 
--Récupérer les fichiers
+- exécuter le fichier
 
 `./download.sh`
 

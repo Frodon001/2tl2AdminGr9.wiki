@@ -6,6 +6,7 @@ si tout est mis en places les pages web respectives sont disponibles aux adresse
    * [b2b](http://b2b.wt2-9.ephec-ti.be/)
 
 ### Vérification des information de la base de donnée
+afin de vérifier directement le contenu de la base de donnée :
    * `docker exec -it <NomDeLImage> bash -l` pour entrer en bash dans le docker
    * `mysql -u user -p`loggin dans mysql (password: user1234)
    * `use db;` séléctionner la db

@@ -1,11 +1,9 @@
 # Installation des services
 
-## Installation des hosts interne
+Afin de mettre les services en places, nous utilisons des docker-compose pour plus de facilitée.
+Les étapes d'installations sont disponibles aux liens suivants pour chaque services.
 
-- téléchargement du docker-compose
-`curl -o docker-compose.yml https://raw.githubusercontent.com/Frodon001/2tl2AdminGr9/master/INTERNE/docker-compose.yml`
-
-- lancement du docker-compose
-`docker-compose up -d`
-
-## Installation du service MAIL
+ * [Installation DMZ](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-DMZ)
+ * [Installation Mail](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-MAIL)
+ * [Installation VOIP](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-VOIP)
+ * [Installation Host interne](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-hosts-interne)

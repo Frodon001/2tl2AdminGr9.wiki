@@ -22,4 +22,12 @@
 
 `docker exec -i dmz_db_1 mysql -uuser -puser1234 db < sql-scripts/db-init.sql`
 
+## Installation des hosts interne
+
+- téléchargement du docker-compose
+`curl -o docker-compose.yml https://raw.githubusercontent.com/Frodon001/2tl2AdminGr9/master/INTERNE/docker-compose.yml`
+
+- lancement du docker-compose
+`docker-compose up -d`
+
 ## Installation du service MAIL

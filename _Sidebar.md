@@ -6,6 +6,7 @@
      * Installation DMZ
      * Installation Mail
      * Installation VOIP
+     * Installation Host interne
 6. [Maintient](https://github.com/Frodon001/2tl2AdminGr9/wiki/Maintient-des-Services)
 7. [Monitoring](https://github.com/Frodon001/2tl2AdminGr9/wiki/Monitoring)
 8. [troubleshooting](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting)

@@ -18,3 +18,26 @@ Pour ce faire, il nous est demandé d'utiliser des conteneurs Docker afin de met
 * Serveur Asterisk
 ***
 Nous devons également couper notre infrastructure en 2 zone, une zone interne et une zone DMZ pour plus de sécuritée
+
+
+## Groupe 2-9
+
+* Lemer Guillaume  `vps798000.ovh.net`
+* Nilens Arnaud   `vps798001.ovh.net`
+* Janssens Florent `vps798002.ovh.net`
+
+## Schéma Logique
+![logique](https://github.com/Frodon001/2tl2AdminGr9/blob/master/documents/Sch%C3%A9maLogique.jpg)
+## Schéma Physique
+![physique](https://github.com/Frodon001/2tl2AdminGr9/blob/master/documents/Sch%C3%A9maPhysique.jpg)
+
+## Rapports
+
+* [Rapport Client](https://github.com/Frodon001/2tl2AdminGr9/blob/master/documents/AdminSystem_Groupe10-Client.pdf)
+* [Rapport Technique](https://github.com/Frodon001/2tl2AdminGr9/blob/master/documents/AdminSystem_Groupe10-Technique.pdf)
+
+## liens
+
+* lien des rapports mis a jour en continu [Overleaf](https://www.overleaf.com/read/fsxszdmrpddk)
+
+* lien évaluation [googleDoc](https://docs.google.com/spreadsheets/d/1bX6_eiObLUtFMnWoalNhQwpon28-ZweBSGlTJwDpga8/edit?usp=sharing)

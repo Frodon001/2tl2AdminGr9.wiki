@@ -5,6 +5,6 @@ Les étapes d'installations sont disponibles aux liens suivants pour chaque serv
 
  * [Installation DMZ](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-DMZ)
 
-_contenant le SOA, le serveur web interne et b2b ainsi que la base de donnée et le serveur VOIP
- * [Installation Mail](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-MAIL)_
+_contenant le SOA, le serveur web interne et b2b ainsi que la base de donnée et le serveur VOIP_
+ * [Installation Mail](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-MAIL)
  * [Installation Host interne](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-hosts-interne)

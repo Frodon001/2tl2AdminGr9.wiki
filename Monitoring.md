@@ -11,3 +11,15 @@ afin de vérifier directement le contenu de la base de donnée :
    * `mysql -u user -p`loggin dans mysql (password: user1234)
    * `use db;` séléctionner la db
    * `show tables;` montrer les tables
+
+### Vérification de l'environement VOIP - Asterisk
+ce connecter directement dans le docker et la console Asterisk :
+   * ` docker exec -it voip bash -l`
+   * `asterisk -rvvv`
+
+affichage du DialPlan
+   * `diaplan show`
+   * `diaplan show <context>`
+
+affichage des utilisateurs
+   * `sip show users`

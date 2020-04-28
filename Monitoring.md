@@ -4,7 +4,7 @@ si tout est mis en places les pages web respectives sont disponibles aux adresse
 
    * [vitrine](http://www.wt2-9.ephec-ti.be/)
    * [b2b](http://b2b.wt2-9.ephec-ti.be/)
-   * [interne](http://internal/wt2-9.ephec-ti/be/) _depuis un ordinateur interne_
+   * [interne](http://internal/wt2-9.ephec-ti/be/)(_depuis un ordinateur interne_)
 
 ### Vérification des information de la base de donnée
 afin de vérifier directement le contenu de la base de donnée :

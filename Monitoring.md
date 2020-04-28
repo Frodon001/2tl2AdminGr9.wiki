@@ -18,8 +18,7 @@ ce connecter directement dans le docker et la console Asterisk :
    * `asterisk -rvvv`
 
 affichage du DialPlan
-   * `diaplan show`
-   * `diaplan show <context>`
+   * `diaplan show` ou `diaplan show <context>`
 
 affichage des utilisateurs
    * `sip show users`

@@ -15,6 +15,9 @@ Pour modifier le contenu de la base de données :
 Pour modifier le contenu des pages web:
    * Stopper le service (a exécuter dans le dossier dossier DMZ) : `docker-compose dow`
    * Modifier a souhait les fichier du dossier `app`
+        1. vitrine : `app/vitrine`
+        2. b2b : `app/b2b`
+        3. interne : `app/internal`
    * Relancer le service (a exécuter dans le dossier dossier DMZ) : `docker-compose up -d`
 ## Service VOIP
 Pour modifier le plan des clients voip :

@@ -34,6 +34,7 @@ Nous devons également couper notre infrastructure en 2 zone, une zone interne e
 ## Rapports
 
 * [Rapport Client](https://github.com/Frodon001/2tl2AdminGr9/blob/master/documents/AdminSystem_Groupe10-Client.pdf)
+* [Rapport Sécurité](https://github.com/Frodon001/2tl2AdminGr9/blob/master/documents/AdminSystem_Groupe10-Secu.pdf)
 * [Rapport Technique](https://github.com/Frodon001/2tl2AdminGr9/blob/master/documents/AdminSystem_Groupe10-Technique.pdf)
 
 ## liens

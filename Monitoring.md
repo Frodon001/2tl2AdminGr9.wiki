@@ -17,7 +17,7 @@ ce connecter directement dans le docker et la console Asterisk :
    * ` docker exec -it voip bash -l`
    * `asterisk -rvvv`
 
-affichage du DialPlan
+affichage du plan d'appel
    * `diaplan show` ou `diaplan show <context>`
 
 affichage des utilisateurs

@@ -26,6 +26,9 @@
 Nous utilisons Fail2ban qui est un framework de prévention contre les intrusions, écrit en Python. Il fonctionne sur les systèmes POSTFIX possédant une interface de contrôle des paquets ou un pare-feu. 
 La configuration suivra
 
+3. UFW (Uncomplicated Firewall)
+Nous utilisons UFW pour la gestion de l'accès aux port afin de restreindre l'accès a nos vps aux services que nous choisissons.
+
 ## DNS
 Sécurisation du DNS par la mise en place du protocole DNSSEC afin de limiter les problèmes de sécuritées en lien avec le serveur DNS.
 

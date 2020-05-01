@@ -23,3 +23,6 @@ affichage du plan d'appel
 
 affichage des utilisateurs
    * `sip show users`
+
+affichage des appels dans les queues
+   *`queue show`ou `queue show <nom-queue>`

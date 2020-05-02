@@ -1,7 +1,7 @@
 
 ## Récupération du ficher de téléchargement
 
-- téléchargement du fichier
+- téléchargement du fichier de téléchargement globale
 
 `curl -o download.sh https://raw.githubusercontent.com/Frodon001/2tl2AdminGr9/master/DMZ/download.sh`
 
@@ -9,14 +9,14 @@
 
 `chmod 777 download.sh`
 
-- exécuter le fichier
+- exécuter le fichier le ficher de téléchargement
 
 `./download.sh`
 
-- Lancement du docker
+- Lancement du docker-compose qui vas permettre de mettre en place l'ensemble des services
 
 `docker-compose up -d`
 
-- Ajout des informations de la base de donnée
+- Ajout des informations de la base de donnée (uniquement au premier lancement)
 
 `docker exec -i dmz_db_1 mysql -uuser -puser1234 db < sql-scripts/db-init.sql`

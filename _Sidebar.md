@@ -4,6 +4,7 @@
 4. [Architecture](https://github.com/Frodon001/2tl2AdminGr9/wiki/Architecture)
 5. [Installation des Services](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-des-Services)
      * [Installation DMZ](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-DMZ)
+     * [Ajout de l'HTTPS](https://github.com/Frodon001/2tl2AdminGr9/wiki/Site-Web-en-HTTPS)
      * [Installation Mail](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-MAIL)
      * [Installation Hôtes interne](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-hosts-interne)
 6. [Maintient](https://github.com/Frodon001/2tl2AdminGr9/wiki/Maintient-des-Services)

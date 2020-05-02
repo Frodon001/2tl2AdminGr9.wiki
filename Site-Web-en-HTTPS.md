@@ -10,12 +10,13 @@ Ceci ne soit être fait que au redémarrage des services web.
 * ` docker exec -it web2in1 bash -l`
 
 ### récupération des fichers nécéssaire a certBot
-* ` apt-get update`
-* ` apt-get install software-properties-common`
-* ` add-apt-repository universe`
-* ` add-apt-repository ppa:certbot/certbot`
-* ` apt-get update`
-
+```bash
+apt-get update
+apt-get install software-properties-common
+add-apt-repository universe
+add-apt-repository ppa:certbot/certbot
+apt-get update
+```
 ### installation de certbot
 * ` apt-get install certbot python3-certbot-apache`
 

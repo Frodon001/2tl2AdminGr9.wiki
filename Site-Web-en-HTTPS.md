@@ -18,7 +18,7 @@ add-apt-repository ppa:certbot/certbot
 apt-get update
 ```
 ### installation de certbot
-* ```bash apt-get install certbot python3-certbot-apache```
+* `apt-get install certbot python3-certbot-apache`
 
 ### mise en place des clefs ssl
 * ` certbot --apache`

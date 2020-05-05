@@ -43,4 +43,7 @@ Sécurisation du DNS par la mise en place du protocole DNSSEC afin de limiter le
 
 Deplus, nous utilisons une infrastucture comprenant un serveur DNS en DMZ pour le contact avec le réseau extérieur, ainsi que un serveur Proxy reléant l'information au réseau interne de l'entreprise. Cela permet d'issoler au mieux les 2 réseau et de mainternir la sécurité vis-a-vis des paquets au seins de notre entrepise, mais aussi de maintenir le réseau fonctionnelle en cas d'attaque DDOS sur le DNS extérieur qui est situé en DMZ.
 
-## MAIL
+## Web
+Les Pages web seront sécurisé par le protocole Https
+
+## Mail

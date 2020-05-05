@@ -9,18 +9,7 @@ Ceci ne soit être fait que au redémarrage des services web.
 ### entée dans le container afin de procéder a l'installation
 * ` docker exec -it web2in1 bash -l`
 
-### récupération des fichers nécéssaire a certBot
-```bash
-apt-get update
-apt-get install software-properties-common
-add-apt-repository universe
-add-apt-repository ppa:certbot/certbot
-apt-get update
-```
-### installation de certbot
-* `apt-get install certbot python3-certbot-apache`
-
-### mise en place des clefs ssl
+### mise en place des clefs ssl par certbot
 * ` certbot --apache`
 
 ### configuration de certbot

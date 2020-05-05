@@ -1,11 +1,18 @@
 ## VPS
 1. SSH & VPS
+   
+   * Créeation d'un utilisateur sur le servuer
+   * Création d'un compte sécurisé pour admin
+   * Sécurisation par clef RSA
+
+   <details><summary> Liste des Commandes </summary>
+   <p>
 
    * Création de l’utilisateur sur le serveur OVH 
       * adduser « name »
       * passwd « password »
 
-   * Création du compte professeur
+   * Création du compte professeur (admin)
       * adduser vvandens
       * passwd *********
       * Editer fichier `/etc/sudoers` en ajoutant la ligne :
@@ -21,6 +28,8 @@
       * Pour les deux dossiers `.ssh` (prof et vous) changer les permissions en tapant `chmod 0600 ~/.ssh/*` sur 
       chaque compte
       * Redemarrez service SSH tapez `sudo service sshd restart`
+  
+  </p> </details>
 
 2. Fail2Ban
 Nous utilisons Fail2ban qui est un framework de prévention contre les intrusions, écrit en Python. Il fonctionne sur les systèmes POSTFIX possédant une interface de contrôle des paquets ou un pare-feu. 

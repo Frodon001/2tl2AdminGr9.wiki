@@ -2,6 +2,8 @@
 
 quelques commandes manuelles sont nécéssaire pour le passage des sites web en https afin d'ajouter leur certificat ssl.
 
+- red
+
 -! Ceci ne soit être fait que a chaque redémarrage des services web. !-
 
 ## installation de certBot

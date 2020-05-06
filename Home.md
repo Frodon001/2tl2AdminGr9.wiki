@@ -13,6 +13,8 @@ Pour ce faire, il nous est demandé d'utiliser des conteneurs Docker afin de met
 * Serveur de base de donnée Mysql
 
 ### 3. Serveur Mail
+* Serveur SMPT Postfix
+* Serveur IMAP/POP Courier
 
 ### 4. Serveur VOIP 
 * Serveur Asterisk

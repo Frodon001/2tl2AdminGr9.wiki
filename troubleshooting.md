@@ -24,3 +24,11 @@ Les informations sur le mauvais fonctionnement du service VOIP ce trouvent dans 
 
 dans les fichers de log à l'adresse : `/var/log/asterisk/messages`
 
+## Serveur MAIL (Postfix / Courier)
+
+Les informations sur le mauvais fonctionnement du service SMTP et IMAP/POP ce trouvent dans le container docker 
+
+* `docker exec -it mail bash -l`
+
+dans les fichers de log à l'adresse : `/var/log/syslog`
+

@@ -4,16 +4,19 @@
 services seront coupé durant la durée de modification de l'un de ceux-ci ❗ 
 
 ## Service DNS
-     * [Maintient DNS](https://github.com/Frodon001/2tl2AdminGr9/wiki/Maintient-SOA)
+* [Maintient DNS](https://github.com/Frodon001/2tl2AdminGr9/wiki/Maintient-SOA)
 
 ## Service Base de Donnée
-     * [Maintient DB](https://github.com/Frodon001/2tl2AdminGr9/wiki/Maintient-DB)
+* [Maintient DB](https://github.com/Frodon001/2tl2AdminGr9/wiki/Maintient-DB)
 
 ## Service Web
-     * [Maintient WEB](https://github.com/Frodon001/2tl2AdminGr9/wiki/Maintient-WEB)
+* [Maintient WEB](https://github.com/Frodon001/2tl2AdminGr9/wiki/Maintient-WEB)
 
 ## Service VOIP
-     * [Maintient VOIP](https://github.com/Frodon001/2tl2AdminGr9/wiki/Maintient-VOIP)
+* [Maintient VOIP](https://github.com/Frodon001/2tl2AdminGr9/wiki/Maintient-VOIP)
 
 ## Service Mail
-     * [Maintient MAIL](https://github.com/Frodon001/2tl2AdminGr9/wiki/Maintient-MAIL)
+* [Maintient MAIL](https://github.com/Frodon001/2tl2AdminGr9/wiki/Maintient-MAIL)
+
+## Services Internes
+* [Maintient Interne](https://github.com/Frodon001/2tl2AdminGr9/wiki/Maintient-Interne)

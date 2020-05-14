@@ -1,6 +1,6 @@
 1. [Home](https://github.com/Frodon001/2tl2AdminGr9/wiki)
 2. [Analyse sécurité](https://github.com/Frodon001/2tl2AdminGr9/wiki/Analyse-sécurité)
-3. [Sécurité](https://github.com/Frodon001/2tl2AdminGr9/wiki/Sécurité-mis-en-place)
+3. [Sécurité Mise En Place](https://github.com/Frodon001/2tl2AdminGr9/wiki/Sécurité-mis-en-place)
 4. [Architecture](https://github.com/Frodon001/2tl2AdminGr9/wiki/Architecture)
 5. [Installation des Services](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-des-Services)
      * [Installation DMZ](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-DMZ)

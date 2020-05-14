@@ -17,6 +17,6 @@
 
 `docker-compose up -d`
 
-- Ajout des informations de la base de donnée (uniquement au premier lancement)
+- Ajout des informations de la base de donnée (en cas de changement de fichier de données)
 
 `docker exec -i dmz_db_1 mysql -uuser -puser1234 db < sql-scripts/db-init.sql`

@@ -1,3 +1,5 @@
+## Vérification DNS
+* [Monitoring DNS](https://github.com/Frodon001/2tl2AdminGr9/wiki/Monitoring-DNS)
 
 ## Vérification des Services Web
 si tout est mis en places les pages web respectives sont disponibles aux adresses suivantes :
@@ -12,11 +14,7 @@ les vérifications pour la mise en place des certificats ssl du site vitrine et 
    * [b2b SSL report](https://www.ssllabs.com/ssltest/analyze.html?d=b2b.wt2-9.ephec-ti.be&hideResults=on)
 
 ## Vérification des information de la base de donnée
-afin de vérifier directement le contenu de la base de donnée :
-   * `docker exec -it <NomDeLImage> bash -l` pour entrer en bash dans le docker
-   * `mysql -u user -p`loggin dans mysql (password: user1234)
-   * `use db;` séléctionner la db
-   * `show tables;` montrer les tables
+* [Monitoring DB](https://github.com/Frodon001/2tl2AdminGr9/wiki/Monitoring-DB)
 
 ## Vérification de l'environement VOIP - Asterisk
 ce connecter directement dans le docker et la console Asterisk :

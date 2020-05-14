@@ -8,6 +8,6 @@
      * [Installation Mail](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-MAIL)
      * [Installation Hôtes interne](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-hosts-interne)
 6. [Maintient](https://github.com/Frodon001/2tl2AdminGr9/wiki/Maintient-des-Services)
-     * [Maintient SOA](https://github.com/Frodon001/2tl2AdminGr9/wiki/Mainteint-SOA)
+     * [Maintient DNS](https://github.com/Frodon001/2tl2AdminGr9/wiki/Mainteint-SOA)
 7. [Monitoring](https://github.com/Frodon001/2tl2AdminGr9/wiki/Monitoring)
 8. [troubleshooting](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting)

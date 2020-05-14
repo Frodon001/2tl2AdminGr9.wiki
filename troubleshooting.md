@@ -1,37 +1,19 @@
 # troubleshooting
 
 ## DNS
-
-### Outils de test
-
-* Commande `dig`
-* Commande `netstat -nlptu`
-* Site web [MxTool](https://mxtoolbox.com/)
+* [troubleshooting DNS](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting-DNS)
 
 ## Base de donnée (MySql)
+* [troubleshooting DB](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting-DB)
 
-Les informations sur le mauvais fonctionnement de la base de donnée ce trouvent dans le container docker 
-
-* `docker exec -it <NomDeLImage> bash -l`
-
-dans les fichers de log à l'adresse : `/var/mysql/mysql.log`
+## Service WEB
+* [troubleshooting WEB](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting-WEB)
 
 ## Serveur VOIP (Asterisk)
-
-Les informations sur le mauvais fonctionnement du service VOIP ce trouvent dans le container docker 
-
-* `docker exec -it voip bash -l`
-
-dans les fichers de log à l'adresse : `/var/log/asterisk/messages`
+* [troubleshooting VOIP](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting-VOIP)
 
 ## Serveur MAIL (Postfix / Courier)
+* [troubleshooting MAIL](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting-MAIL)
 
-Les informations sur le mauvais fonctionnement du service SMTP et IMAP/POP ce trouvent dans le container docker 
-
-* `docker exec -it mail bash -l`
-
-dans les fichers de log à l'adresse : `/var/log/syslog`
-### Nous avons la possibilité de tester notre installation mail directement sur mail-tester
-![mail-tester](https://github.com/Frodon001/2tl2AdminGr9/blob/master/documents/Mail-tester.png)
-![mail-tester1](https://github.com/Frodon001/2tl2AdminGr9/blob/master/documents/Mail-tester1.png)
-
+## Services Internes
+* [troubleshooting Interne](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting-Interne)

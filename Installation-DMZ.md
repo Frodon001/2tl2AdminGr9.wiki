@@ -1,3 +1,5 @@
+```L'installation de la DMS comprend les services DNS, Web, DNS, et VOIP
+Celle-ci ne dois donc n'être exécuté que une fois afin de rendre l'ensemble des ces services accessibles et fonctionnelle.```
 
 ## Récupération du ficher de téléchargement
 

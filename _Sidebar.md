@@ -25,7 +25,7 @@
      * [VOIP](https://github.com/Frodon001/2tl2AdminGr9/wiki/Monitoring-VOIP)
      * [MAIL](https://github.com/Frodon001/2tl2AdminGr9/wiki/Monitoring-MAIL)
      * [Interne](https://github.com/Frodon001/2tl2AdminGr9/wiki/Monitoring-Interne)
-8. [troubleshooting](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting)
+8. [Troubleshooting](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting)
      * [DNS](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting-DNS)
      * [DB](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting-DB)
      * [WEB](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting-WEB)

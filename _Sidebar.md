@@ -13,6 +13,6 @@
      * [Maintient WEB](https://github.com/Frodon001/2tl2AdminGr9/wiki/Maintient-WEB)
      * [Maintient VOIP](https://github.com/Frodon001/2tl2AdminGr9/wiki/Maintient-VOIP)
      * [Maintient MAIL](https://github.com/Frodon001/2tl2AdminGr9/wiki/Maintient-MAIL)
-     * [Maintient Internes](https://github.com/Frodon001/2tl2AdminGr9/wiki/Maintient-Interne)
+     * [Maintient Interne](https://github.com/Frodon001/2tl2AdminGr9/wiki/Maintient-Interne)
 7. [Monitoring](https://github.com/Frodon001/2tl2AdminGr9/wiki/Monitoring)
 8. [troubleshooting](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting)

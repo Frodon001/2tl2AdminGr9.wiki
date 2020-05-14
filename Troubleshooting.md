@@ -1,5 +1,3 @@
-# troubleshooting
-
 ## DNS
 * [troubleshooting DNS](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting-DNS)
 

@@ -34,6 +34,10 @@ Du côté du serveur DNS :
 * utilisation d'un proxy en interne 
 * mise en place de DNSSEC
 
+Du côté du serveur Mail :
+
+* mise en place du Fail2Ban et iptables
+* sécurisation des comptes utilisateurs par cryptage mot de passe dans la base de donnée
 
 
 

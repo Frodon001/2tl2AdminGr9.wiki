@@ -32,3 +32,4 @@
      * [VOIP](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting-VOIP)
      * [MAIL](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting-MAIL)
      * [Interne](https://github.com/Frodon001/2tl2AdminGr9/wiki/troubleshooting-Interne)
+9. [Répartition des Taches](https://github.com/Frodon001/2tl2AdminGr9/wiki/taches)

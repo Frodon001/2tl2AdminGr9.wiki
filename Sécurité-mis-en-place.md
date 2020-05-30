@@ -47,3 +47,11 @@ Deplus, nous utilisons une infrastucture comprenant un serveur DNS en DMZ pour l
 Les Pages web seront sécurisé par le protocole Https
 
 ## Mail
+* mise en place du Fail2Ban et iptables pour contrôler les ports à ouvrir
+* sécurisation des comptes utilisateurs par cryptage mot de passe dans la base de donnée.
+Tous les nouveaux comptes utilisateurs ajoutés dans la base de donnée, passe par un cryptage de mot de passe.
+Quand les utilisateurs veulent se connecter à leur boîte mail, il se connecte avec un login et un mot de passe, le mot de passe est décrypté au moment de la connexion. 
+* De plus, un `Certificat électronique ssl/tls` à été mis en place pour contrôler l’identité et crypter les échanges.
+* DKIM 
+* DMARC
+* SPF (SenderID)

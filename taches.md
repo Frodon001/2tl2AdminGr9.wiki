@@ -18,6 +18,9 @@
 * Machines internes
 * Site b2b
 * Database
+* Sécurisation VPS
+* SSH
+* Wiki
 * Rapports
 
 ### Janssens Florent

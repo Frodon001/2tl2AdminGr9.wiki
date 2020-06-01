@@ -9,10 +9,14 @@
 * VOIP
 * Database
 * Architecture du wiki
+* Complétion du wiki
 * Rapports
 * Sécurisation VPS et configuration ssh
-* Wiki
 * Rapports (client,technique et de sécurité)
+
+<details><summary> Conclusion </summary> <p>
+
+</p></details>
 
 ### Nilens Arnaud
 * Machines internes
@@ -22,6 +26,10 @@
 * SSH
 * Wiki
 * Rapports
+
+<details><summary> Conclusion </summary> <p>
+
+</p></details>
 
 ### Janssens Florent
 

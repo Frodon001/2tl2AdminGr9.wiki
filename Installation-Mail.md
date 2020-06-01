@@ -1,2 +1,2 @@
-En cours de rédaction des dockerfiles. 
-Encore certains bugs lors de la création des images.
+## Si nous voulons déployer notre serveur mail grâce à docker : 
+`docker pull frodon001/wt_mail:latest`

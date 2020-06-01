@@ -14,5 +14,7 @@
 `sudo mysqladmin -u root -p create mailserver`
 
 `sudo mysql -u root -p`
+
+* Ensuite une fois connecté à mysql éxécutez le script postfix.sql se trouvant dans le dossier `MAIL/database_postfix/sql-scripts/postfix.sql` de ce repository
   
   </p> </details>

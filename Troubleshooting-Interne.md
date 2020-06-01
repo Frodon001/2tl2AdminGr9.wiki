@@ -1,0 +1,1 @@
+Les machines internes étant de simples containers Ubuntu, il ne devrait normalement pas y avoir d'erreurs lors de leurs lancements.

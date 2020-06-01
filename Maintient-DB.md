@@ -3,6 +3,6 @@ services seront coupé durant la durée de modification de l'un de ceux-ci ❗
 
 ## Service Base de Donnée
 Pour modifier le contenu de la base de données :
-   * Stopper le service (a exécuter dans le dossier dossier DMZ) : `docker-compose down`
-   * Modifier a souhait le fichier `db-init.sql` dans le dossier `sql-scripts`
-   * Relancer le service (a exécuter dans le dossier dossier DMZ) : `docker-compose up -d`
+   * Stopper le service (à exécuter dans le dossier DMZ) : `docker-compose down`
+   * Modifier à souhait le fichier `db-init.sql` dans le dossier `sql-scripts`
+   * Relancer le service (à exécuter dans le dossier DMZ) : `docker-compose up -d`

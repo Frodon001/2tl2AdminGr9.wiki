@@ -1,28 +1,28 @@
 ```
-L'installation de la DMS comprend les services :
+L'installation de la DMZ comprend les services :
  - DNS
  - Web
  - DNS
  - VOIP
-Celle-ci ne dois donc n'être exécuté que une fois afin de rendre l'ensemble
-des ces services accessibles et fonctionnelle.
+Celle-ci ne doit donc être exécutée qu'une fois afin de rendre l'ensemble
+des ces services accessibles et fonctionnels.
 ```
 
 ## Récupération du ficher de téléchargement
 
-- téléchargement du fichier de téléchargement globale
+- Téléchargement du fichier de téléchargement global
 
 `curl -o download.sh https://raw.githubusercontent.com/Frodon001/2tl2AdminGr9/master/DMZ/download.sh`
 
-- rendre le fichier exécutable
+- Rendre le fichier exécutable
 
 `chmod 777 download.sh`
 
-- exécuter le fichier le ficher de téléchargement
+- Exécuter le fichier de téléchargement
 
 `./download.sh`
 
-- Lancement du docker-compose qui vas permettre de mettre en place l'ensemble des services
+- Lancement du docker-compose qui va permettre de mettre en place l'ensemble des services
 
 `docker-compose up -d`
 

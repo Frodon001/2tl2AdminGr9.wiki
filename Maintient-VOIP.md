@@ -3,9 +3,9 @@ services seront coupé durant la durée de modification de l'un de ceux-ci ❗
 
 ## Service VOIP
 Pour modifier le plan des clients voip :
-   * Stopper le service (a exécuter dans le dossier dossier DMZ) : `docker-compose down`
-   * Modifier a souhait les fichier de configuration Asterisk dans `voip/conf`
-   * Relancer le service (a exécuter dans le dossier dossier DMZ) : `docker-compose up -d`
+   * Stopper le service (à exécuter dans le dossier DMZ) : `docker-compose down`
+   * Modifier à souhait les fichier de configuration Asterisk dans `voip/conf`
+   * Relancer le service (à exécuter dans le dossier DMZ) : `docker-compose up -d`
 ---
 * `extensions.conf` → configuration du routage.
 * `iax.conf` → communication IAX2 entre deux services Asterisk.

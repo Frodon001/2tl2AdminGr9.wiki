@@ -2,18 +2,18 @@
 
 ### Analyse
 
-Différentes zones de notre réseau sont sujet a des attaques.
+Différentes zones de notre réseau sont sujets à des attaques.
 
-Nos vps
+Nos VPS
 1. Hacking
 2. DDOS (force brute)
-3. virus et autres infections
+3. Virus et autres infections
 
 Le Serveur DNS
 1. Interception des paquets
-2. falsification des paquets
-3. corruption des paquets
-4. attaque DDOS
+2. Falsification des paquets
+3. Corruption des paquets
+4. Attaque DDOS
 
 Le Serveur Mail
 1. Spam
@@ -24,21 +24,21 @@ Le Serveur Mail
 ### Contre mesures
 Nous avons commencé par sécuriser nos VPS :
 
-* connexion uniquement en SSH
-* utilisation de clefs RSA
-* sécurisation des dockers (en cours)
-* mise en place du Fail2Ban
+* Connexion uniquement en SSH
+* Utilisation de clefs RSA
+* Sécurisation des dockers
+* Mise en place du Fail2Ban
 
 Du côté du serveur DNS :
 
-* mise en place du DNS en DMZ
-* utilisation d'un proxy en interne 
-* mise en place de DNSSEC
+* Mise en place du DNS en DMZ
+* Utilisation d'un proxy en interne 
+* Mise en place de DNSSEC
 
 Du côté du serveur Mail :
 
-* mise en place du Fail2Ban et iptables
-* sécurisation des comptes utilisateurs par cryptage mot de passe dans la base de donnée
+* Mise en place du Fail2Ban et iptables
+* Sécurisation des comptes utilisateurs par cryptage mot de passe dans la base de donnée
 
 
 

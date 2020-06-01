@@ -1,6 +1,6 @@
 # Maintient des Services
 
-❗si les services DNS, Web, DB et VOIP sont lancé ensemble par le `docker-compose` principale tout ces 
+❗Si les services DNS, Web, DB et VOIP sont lancé ensemble par le `docker-compose` principale tout ces 
 services seront coupé durant la durée de modification de l'un de ceux-ci ❗ 
 
 ## Service DNS

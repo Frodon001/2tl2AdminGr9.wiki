@@ -7,12 +7,12 @@
 <details><summary> Liste des Commandes pour l’installation de postfix, dovecot et mysql </summary>
    <p>
 
-   `sudo apt-get install postfix postfix-mysql dovecot-core dovecot-imapd dovecot-pop3d dovecot-lmtpd dovecot-mysql mysql-server
+  ` sudo apt-get install postfix postfix-mysql dovecot-core dovecot-imapd dovecot-pop3d dovecot-lmtpd dovecot-mysql mysql-server`
 
-sudo mysql_secure_installation
+`sudo mysql_secure_installation`
 
-sudo mysqladmin -u root -p create mailserver
+`sudo mysqladmin -u root -p create mailserver`
 
-sudo mysql -u root -p`
+`sudo mysql -u root -p`
   
   </p> </details>

@@ -29,7 +29,7 @@ Pour une note positive, j'ai réellement l'impression d'avoir découvert un mond
 Au final, ce projet nous aura apporter beaucoup de mon point de vue, et nous avons quand même quelque chose de fonctionnel même si imparfait.
 </p></details>
 
----
+
 ## Nilens Arnaud
 * Machines internes
 * Site b2b
@@ -43,7 +43,7 @@ Au final, ce projet nous aura apporter beaucoup de mon point de vue, et nous avo
 
 </p></details>
 
----
+
 ## Janssens Florent
 
 * Sécurisation VPS et configuration ssh

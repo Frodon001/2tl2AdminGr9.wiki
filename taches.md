@@ -11,9 +11,9 @@
 * Rapports
 
 ### Nilens Arnaud
-*Machines internes
-*Site b2b
-*Rapports
+* Machines internes
+* Site b2b
+* Rapports
 
 ### Janssens Florent
 

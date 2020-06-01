@@ -19,7 +19,7 @@ Pour se faire, il nous est demandé d'utiliser des conteneurs Docker afin de met
 ### 4. Serveur VOIP 
 * Serveur Asterisk
 ***
-Nous devons également couper notre infrastructure en 2 zone, une zone interne et une zone DMZ pour plus de sécurité.
+Nous devons également couper notre infrastructure en 2 zones, une zone interne et une zone DMZ pour plus de sécurité.
 
 
 ## Groupe 2-9
@@ -41,6 +41,6 @@ Nous devons également couper notre infrastructure en 2 zone, une zone interne e
 
 ## liens
 
-* lien des rapports mis a jour en continu [Overleaf](https://www.overleaf.com/read/fsxszdmrpddk)
+* lien des rapports mis à jour en continu [Overleaf](https://www.overleaf.com/read/fsxszdmrpddk)
 
 * lien évaluation [googleDoc](https://docs.google.com/spreadsheets/d/1bX6_eiObLUtFMnWoalNhQwpon28-ZweBSGlTJwDpga8/edit?usp=sharing)

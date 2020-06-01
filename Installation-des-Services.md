@@ -1,6 +1,6 @@
 # Installation des services
 
-Afin de mettre les services en places, nous utilisons des docker-compose pour plus de facilitée.
+Afin de mettre les services en places, nous utilisons des docker-compose pour plus de facilité.
 Les étapes d'installations sont disponibles aux liens suivants pour chaque services.
 
 

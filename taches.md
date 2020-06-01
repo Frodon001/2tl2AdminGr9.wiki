@@ -16,15 +16,15 @@
 * Rapports (client,technique et de sécurité)
 
 <details><summary> Conclusion </summary> <p>
-Ce projet fut d'abord très intimident, autant du point de vue de la charge de travail a réaliser que les services et technologies qui nous étaient presque toutes encore inconnues. Ce qui rendis le lancement du projet assez laborieux.
+Ce projet fut d'abord très intimident, autant du point de vue de la charge de travail à réaliser que les services et technologies qui nous étaient presque toutes encore inconnues. Ce qui rendit le lancement du projet assez laborieux.
 
-Beaucoup de recherche et de discussion auront été nécéssaire afin de comprendre le fonctionnement des différents services a mettre en place ainsi que leurs interconnexions. Cela pris donc énormément de temps autant pour le développement des services attendu par le client autant que pou les recherches personnel a réaliser afin de savoir comment tout mettre en place.
+Beaucoup de recherches et de discussion auront été nécessaires afin de comprendre le fonctionnement des différents services à mettre en place ainsi que leurs interconnexions. Cela prit donc énormément de temps autant pour le développement des services attendu par le client que pour les recherches personnelles à réaliser afin de savoir comment tout mettre en place.
 
-En plus de cela, le confinement n'aida pas le travail de groupe. Nous avions des moyen de discussion (facebook, discorde, ... ) mais il fut assez rare de tout le monde soit présent en même temps pour partager les information ou aider/demander de l'aide aux autres membres du groupe.
+En plus de cela, le confinement n'a pas favorisé la dynamique de groupe. Nous avions des moyens de discussion (Facebook, Discord, ... ) mais il fut assez rare que tout le monde soit présent en même temps pour partager les information ou aider/demander de l'aide aux autres membres du groupe.
 
-La fin du projet c'est précipité, et avec les nombreux autres travaux qui ce sont rajouté, la finalité de certains de nos services n'ont pas eu le temps d'être mis en place. Ce qui laisse un gout assez amer dans la bouche au vus du travail accomplis.
+La fin du projet s'est précipitée, et avec les nombreux autres travaux qui se sont rajoutés, la finalité de certains de nos services n'ont pas eu le temps d'être mis en place. Ce qui laisse un goût assez amer dans la bouche au vu du travail accompli.
 
-Pour une note positive, j'ai réellement l'impression d'avoir découvert un monde nouveau, remplis de possibilité. D'autant plus que Docker étant de plus en plus utilisé, ayant déjà fait nos premier pas avec ce sytème, cela sera plus facile pour nous dans le futur de l'utiliser. Je pense également que nous avons appris des choses sur la dynamique de groupe mais également sur la gestion de l'apprentissage d'une nouvelle technologie que nous devons immédiatement mettre en place.
+Pour une note positive, j'ai réellement l'impression d'avoir découvert un monde nouveau, remplit de possibilités. D'autant plus que Docker étant de plus en plus utilisé, ayant déjà fait nos premier pas avec ce système, cela sera plus facile pour nous dans le futur de l'utiliser. Je pense également que nous avons appris des choses sur la dynamique de groupe mais également sur la gestion de l'apprentissage d'une nouvelle technologie que nous devons immédiatement mettre en place.
 
 Au final, ce projet nous aura apporter beaucoup de mon point de vue, et nous avons quand même quelque chose de fonctionnel même si imparfait.
 </p></details>
@@ -40,6 +40,10 @@ Au final, ce projet nous aura apporter beaucoup de mon point de vue, et nous avo
 * Rapports
 
 <details><summary> Conclusion </summary> <p>
+
+Lors du lancement du projet, nous étions, je pense, un peu perdus et désorientés face au sujet et la charge du travail. Cependant, nous avons vite réussi à trouver nos marques et à nous organiser de manière efficace. Bien que la crise sanitaire que nous traversons n'a pas aidé à la dynamique de groupe, le projet a avancé mais à un rythme assez réduit. Même s'il reste quelques points à fignoler et à rendre totalement opérationnels, nous sommes satisfaits du travail fournit. 
+
+Ce projet m'a beaucoup plu, je pense sincèrement avoir appris des choses utiles et qui me serviront plus tard. La découverte de Docker ainsi que tout les services, même si cela a parfois été fastidieux, m'ont apportés énormément de connaissances et d'outils pratiques. 
 
 </p></details>
 

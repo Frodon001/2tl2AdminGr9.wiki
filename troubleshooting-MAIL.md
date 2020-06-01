@@ -1,4 +1,4 @@
-## Serveur MAIL (Postfix / Courier)
+## Serveur MAIL (Postfix / Dovecot)
 
 Les informations sur le mauvais fonctionnement du service SMTP et IMAP/POP ce trouvent dans le container docker 
 

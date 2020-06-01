@@ -2,7 +2,7 @@
 `docker pull frodon001/wt_mail:latest`
 <br>
 
-## Voici la première procédure d'installation que nous avions effectué sur notre vps `51.178.41.95` : 
+### Voici la première procédure d'installation que nous avions effectué sur notre vps `51.178.41.95` : 
 
 <details><summary> Liste des Commandes pour l’installation de postfix, dovecot et mysql </summary>
    <p>

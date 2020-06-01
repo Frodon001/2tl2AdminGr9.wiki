@@ -10,6 +10,9 @@
 * Database
 * Architecture du wiki
 * Rapports
+* Sécurisation VPS et configuration ssh
+* Wiki
+* Rapports (client,technique et de sécurité)
 
 ### Nilens Arnaud
 * Machines internes

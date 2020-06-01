@@ -7,12 +7,14 @@
 * Site web interne
 * Site web Vitrine
 * VOIP
+* Database
 * Architecture du wiki
 * Rapports
 
 ### Nilens Arnaud
 * Machines internes
 * Site b2b
+* Database
 * Rapports
 
 ### Janssens Florent

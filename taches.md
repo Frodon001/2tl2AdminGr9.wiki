@@ -1,6 +1,7 @@
 # Répartition des taches
 
-### Lemer Guillaume
+
+## Lemer Guillaume
 
 * DNS Externe
 * DNS interne
@@ -28,7 +29,8 @@ Pour une note positive, j'ai réellement l'impression d'avoir découvert un mond
 Au final, ce projet nous aura apporter beaucoup de mon point de vue, et nous avons quand même quelque chose de fonctionnel même si imparfait.
 </p></details>
 
-### Nilens Arnaud
+---
+## Nilens Arnaud
 * Machines internes
 * Site b2b
 * Database
@@ -41,7 +43,8 @@ Au final, ce projet nous aura apporter beaucoup de mon point de vue, et nous avo
 
 </p></details>
 
-### Janssens Florent
+---
+## Janssens Florent
 
 * Sécurisation VPS et configuration ssh
 * Serveur mail

@@ -3,7 +3,7 @@
 Quelques commandes manuelles sont nécessaires pour le passage des sites web en https afin d'ajouter leurs certificats ssl.
 
 :exclamation:
-`Ceci ne soit être fait que à chaque redémarrage des services web.`
+`Ceci doit être fait à chaque redémarrage des services web.`
 :exclamation:
 
 ## Installation de certBot
